@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>movieMainWindow</class>
+ <widget class="QMainWindow" name="movieMainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1211</width>
+    <height>979</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>My Movie Collection</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow { background-color: #171717; }</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">QWidget#centralwidget { background-color: #171717; color: white; font-family: Arial; }</string>
+   </property>
+   <widget class="QFrame" name="headerFrame">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>20</y>
+      <width>1140</width>
+      <height>110</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame { background-color: #192b45; border-radius: 16px; }</string>
+    </property>
+    <widget class="QLabel" name="titleLabel">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>20</y>
+       <width>600</width>
+       <height>42</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: white; font-size: 30px; font-weight: bold; background: transparent;</string>
+     </property>
+     <property name="text">
+      <string>My Movie Collection</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="subtitleLabel">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>68</y>
+       <width>600</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #b9c7d8; font-size: 16px; background: transparent;</string>
+     </property>
+     <property name="text">
+      <string>Organize, rate, and track your favorite movies</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="totalMoviesFrame">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>150</y>
+      <width>550</width>
+      <height>125</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame { background-color: #141414; border-radius: 14px; }</string>
+    </property>
+    <widget class="QLabel" name="totalMoviesLabel">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>17</y>
+       <width>250</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #aaaaaa; font-size: 16px; background: transparent;</string>
+     </property>
+     <property name="text">
+      <string>Total Movies</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="totalMoviesCountLabel">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>50</y>
+       <width>200</width>
+       <height>55</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: white; font-size: 40px; font-weight: bold; background: transparent;</string>
+     </property>
+     <property name="text">
+      <string>0</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="watchedMoviesFrame">
+    <property name="geometry">
+     <rect>
+      <x>590</x>
+      <y>150</y>
+      <width>550</width>
+      <height>125</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame { background-color: #141414; border-radius: 14px; }</string>
+    </property>
+    <widget class="QLabel" name="watchedLabel">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>17</y>
+       <width>250</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #aaaaaa; font-size: 16px; background: transparent;</string>
+     </property>
+     <property name="text">
+      <string>Watched</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="watchedCountLabel">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>50</y>
+       <width>200</width>
+       <height>55</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: white; font-size: 40px; font-weight: bold; background: transparent;</string>
+     </property>
+     <property name="text">
+      <string>0</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="addMovieLabel">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>295</y>
+      <width>400</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white; font-size: 27px; font-weight: bold;</string>
+    </property>
+    <property name="text">
+     <string>Add a Movie</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="movieTitleLabel">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>345</y>
+      <width>500</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #aaaaaa; font-size: 17px; font-weight: bold;</string>
+    </property>
+    <property name="text">
+     <string>Movie Title</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="movieTitleLineEdit">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>375</y>
+      <width>545</width>
+      <height>55</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit { background: #191919; color: white; border: 1px solid #333333; border-radius: 12px; padding: 10px; font-size: 17px; } QLineEdit:focus { border: 1px solid #3674f5; }</string>
+    </property>
+    <property name="placeholderText">
+     <string>Enter movie title</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="genreLabel">
+    <property name="geometry">
+     <rect>
+      <x>580</x>
+      <y>345</y>
+      <width>500</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #aaaaaa; font-size: 17px; font-weight: bold;</string>
+    </property>
+    <property name="text">
+     <string>Genre</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="genreComboBox">
+    <property name="geometry">
+     <rect>
+      <x>580</x>
+      <y>375</y>
+      <width>560</width>
+      <height>55</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QComboBox { background: #191919; color: white; border: 1px solid #333333; border-radius: 12px; padding: 10px; font-size: 17px; } QComboBox QAbstractItemView { background: #191919; color: white; selection-background-color: #2864e8; }</string>
+    </property>
+    <item>
+     <property name="text">
+      <string>Select genre</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Action</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Comedy</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Drama</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Horror</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Romance</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Sci-Fi</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Thriller</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Animation</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Other</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QLabel" name="yearLabel">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>450</y>
+      <width>500</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #aaaaaa; font-size: 17px; font-weight: bold;</string>
+    </property>
+    <property name="text">
+     <string>Release Year</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="yearLineEdit">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>480</y>
+      <width>545</width>
+      <height>55</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit { background: #191919; color: white; border: 1px solid #333333; border-radius: 12px; padding: 10px; font-size: 17px; } QLineEdit:focus { border: 1px solid #3674f5; }</string>
+    </property>
+    <property name="placeholderText">
+     <string>e.g. 2020</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ratingLabel">
+    <property name="geometry">
+     <rect>
+      <x>580</x>
+      <y>450</y>
+      <width>500</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #aaaaaa; font-size: 17px; font-weight: bold;</string>
+    </property>
+    <property name="text">
+     <string>Rating (0–10)</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="ratingLineEdit">
+    <property name="geometry">
+     <rect>
+      <x>580</x>
+      <y>480</y>
+      <width>560</width>
+      <height>55</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit { background: #191919; color: white; border: 1px solid #333333; border-radius: 12px; padding: 10px; font-size: 17px; } QLineEdit:focus { border: 1px solid #3674f5; }</string>
+    </property>
+    <property name="placeholderText">
+     <string>e.g. 8.5</string>
+    </property>
+   </widget>
+   <widget class="QCheckBox" name="watchedCheckBox">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>560</y>
+      <width>200</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QCheckBox { color: white; font-size: 17px; spacing: 10px; }</string>
+    </property>
+    <property name="text">
+     <string>Watched</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="addMovieButton">
+    <property name="geometry">
+     <rect>
+      <x>970</x>
+      <y>550</y>
+      <width>170</width>
+      <height>55</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton { background-color: #2864e8; color: white; border: none; border-radius: 12px; font-size: 17px; font-weight: bold; } QPushButton:hover { background-color: #3976f5; }</string>
+    </property>
+    <property name="text">
+     <string>Add Movie</string>
+    </property>
+   </widget>
+   <widget class="QFrame" name="separatorFrame">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>630</y>
+      <width>1140</width>
+      <height>1</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #303030; border: none;</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="myMoviesLabel">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>665</y>
+      <width>400</width>
+      <height>45</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white; font-size: 27px; font-weight: bold;</string>
+    </property>
+    <property name="text">
+     <string>My Movies</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="searchLineEdit">
+    <property name="geometry">
+     <rect>
+      <x>930</x>
+      <y>660</y>
+      <width>210</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit { background: #191919; color: white; border: 1px solid #333333; border-radius: 12px; padding: 8px; font-size: 16px; } QLineEdit:focus { border: 1px solid #3674f5; }</string>
+    </property>
+    <property name="placeholderText">
+     <string>Search movies...</string>
+    </property>
+   </widget>
+   <widget class="QTableWidget" name="moviesTableWidget">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>720</y>
+      <width>1140</width>
+      <height>145</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QTableWidget { background-color: #171717; color: white; gridline-color: #303030; border: none; font-size: 15px; } QHeaderView::section { background-color: #171717; color: white; border: none; border-bottom: 1px solid #333333; padding: 10px; font-weight: bold; } QTableWidget::item { padding: 8px; } QTableWidget::item:selected { background-color: #263e60; }</string>
+    </property>
+    <property name="rowCount">
+     <number>0</number>
+    </property>
+    <property name="columnCount">
+     <number>5</number>
+    </property>
+    <column>
+     <property name="text">
+      <string>Title</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Genre</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Year</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Rating</string>
+     </property>
+    </column>
+    <column>
+     <property name="text">
+      <string>Status</string>
+     </property>
+    </column>
+   </widget>
+   <widget class="QPushButton" name="deleteMovieButton">
+    <property name="geometry">
+     <rect>
+      <x>930</x>
+      <y>885</y>
+      <width>210</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton { background-color: #191919; color: white; border: 1px solid #333333; border-radius: 12px; font-size: 16px; } QPushButton:hover { background-color: #303030; }</string>
+    </property>
+    <property name="text">
+     <string>Delete Selected Movie</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1211</width>
+     <height>18</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
